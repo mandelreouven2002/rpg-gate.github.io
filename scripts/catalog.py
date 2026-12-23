@@ -250,8 +250,8 @@ def build_item(root, it, items, data):
            if it.get("image") else "")
     fmt = "".join(f"<span>{FORMATS.get(f, f)}</span>" for f in it.get("formats") or [])
     checked = date_he(it.get("price_checked"))
-    price_line = ('<p>המשחק חינמי, וההורדה ישירה.</p>' if free
-                  else f'<p>המחיר נבדק ב-{checked} ועשוי להשתנות. המחיר הקובע הוא בחנות.</p>' if checked and it.get("price")
+    price_line = ('<p>המוצר זמין בחינם באתר המקור.</p>' if free
+                  else f'<p>המחיר נבדק ב-{checked} ועשוי להשתנות. המחיר הקובע הוא בחנות.</p>' if checked and (it.get("price") or it.get("price_text"))
                   else '<p>המחיר מופיע בחנות, ויכול להשתנות לפי פורמט.</p>')
     also = ""
     if it.get("also"):
@@ -339,7 +339,7 @@ def build_item(root, it, items, data):
         desc_meta = desc_meta[:157].rsplit(" ", 1)[0] + "…"
     return shell(root, 2, title=title, desc=desc_meta, url=url, body=body, head=head, scripts=script, og_type="product",
                  img=(SITE + "catalog/" + url_path(it["image"])) if it.get("image") else SITE + "static/og-image.png",
-                 img_alt=it.get("image_alt") or it["title"], card="summary", current="cat")
+                 img_alt=(it.get("image_alt") or it["title"]) if it.get("image") else "שער להרפתקה", card="summary", current="cat")
 
 
 def build(root, write):
