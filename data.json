@@ -501,6 +501,69 @@
       "location":"רחובות",
       "description":"חוגי משחקי תפקידים, הנחייה פרטית, ספק חרבות ספוג, סדנאות חרבות, ועוד!",
       "link":"https://haranyakir.wixsite.com/swords"
+    },
+    {
+      "name":"רשת המתנ״סים קריית ים",
+      "type":[
+        "matnas"
+      ],
+      "location":"קריית ים",
+      "description":"חוג מבוכים ודרקונים לילדים בכיתה ג׳.",
+      "link":"https://www.matnasky.com/page.php?id=1657297&type=hug"
+    },
+    {
+      "name":"רשת המתנ״סים כרמיאל",
+      "type":[
+        "matnas"
+      ],
+      "location":"כרמיאל",
+      "description":"קבוצות מבוכים ודרקונים לכיתות ג׳–ו׳ ולכיתות י׳ ומעלה.",
+      "link":"https://www.m-karmiel.co.il/page.php?id=1662522&type=hug"
+    },
+    {
+      "name":"מרכז קהילתי מטאור",
+      "type":[
+        "matnas"
+      ],
+      "location":"הרצליה",
+      "description":"קבוצות מבוכים ודרקונים לכיתות ד׳–ו׳ וה׳–ז׳.",
+      "link":"https://meteor-herzliya.org.il/class/%D7%9E%D7%91%D7%95%D7%9B%D7%99%D7%9D-%D7%95%D7%93%D7%A8%D7%A7%D7%95%D7%A0%D7%99%D7%9D-%D7%94-%D7%96-2/"
+    },
+    {
+      "name":"מתנ״ס רמת אליהו",
+      "type":[
+        "matnas"
+      ],
+      "location":"ראשון לציון",
+      "description":"חוג מבוכים ודרקונים לילדים, בקבוצות מתחילים ומתקדמים.",
+      "link":"https://www.ramateliahu.org.il/page.php?id=1689312&type=hug"
+    },
+    {
+      "name":"מרכז אופק",
+      "type":[
+        "matnas"
+      ],
+      "location":"גדרה",
+      "description":"חוג מבוכים ודרקונים בקבוצות למתחילים, למתקדמים ולנוער.",
+      "link":"https://www.ofekgedera.org.il/page.php?id=30196&type=hug"
+    },
+    {
+      "name":"החוגים העירוניים בכפר סבא",
+      "type":[
+        "matnas"
+      ],
+      "location":"כפר סבא",
+      "description":"חוגי מבוכים ודרקונים, כולל קבוצה לכיתות ז׳ ומעלה.",
+      "link":"https://hugim.kfar-saba.muni.il/classes/hugim%3A996-2127-0-17"
+    },
+    {
+      "name":"מרכז קהילתי יואב",
+      "type":[
+        "matnas"
+      ],
+      "location":"שדה יואב",
+      "description":"חוג מבוכים ודרקונים של מועצה אזורית יואב לכיתות ב׳–ד׳.",
+      "link":"https://www.matnas-yoav.org.il/"
     }
   ],
 

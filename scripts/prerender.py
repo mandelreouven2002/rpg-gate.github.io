@@ -20,7 +20,7 @@ SITE = "https://gate.roleplay.top/"
 
 MONTHS = ["ינואר", "פברואר", "מרץ", "אפריל", "מאי", "יוני", "יולי", "אוגוסט", "ספטמבר", "אוקטובר", "נובמבר", "דצמבר"]
 TYPE = {"organization": "ארגון/עמותה", "event": "אירוע/כנס", "group": "קהילה/קבוצה", "store": "חנות/ציוד",
-        "venue": "מתחם משחקים", "activities": "סדנאות והפעלות", "kids": "חוגי ילדים"}
+        "venue": "מתחם משחקים", "activities": "סדנאות והפעלות", "kids": "חוגי ילדים", "matnas": "מתנ״ס ומרכז קהילתי"}
 PIN = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 13s4.5-4.2 4.5-7.3a4.5 4.5 0 0 0-9 0C2.5 8.8 7 13 7 13z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="7" cy="5.8" r="1.5" fill="currentColor"/></svg>'
 CAL = '<svg viewBox="0 0 14 14" aria-hidden="true"><rect x="1.5" y="2.5" width="11" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M1.5 5.5h11M4.5 1v3M9.5 1v3" stroke="currentColor" stroke-width="1.4"/></svg>'
 FLASK = "M10 5H18V18.7A12 12 0 1 1 10 18.7Z"
@@ -179,7 +179,7 @@ def ld(data, date):
 
     def biz(it):
         t = types_of(it)
-        kind = "Store" if "store" in t else "EntertainmentBusiness" if "venue" in t else "LocalBusiness"
+        kind = "Store" if "store" in t else "EntertainmentBusiness" if "venue" in t else "Organization" if "matnas" in t else "LocalBusiness"
         b = {"@type": kind, "name": it.get("name"), "url": it.get("link"), "description": it.get("description")}
         if it.get("location"):
             b["areaServed"] = {"@type": "Place", "name": it["location"]}
@@ -488,7 +488,7 @@ def build_llms_full(data):
     for name, f in guide_files():
         parts += ["---", f"מקור: {SITE}articles/systems/{name}", "", f.read_text(encoding="utf-8").strip(), ""]
     parts += ["---", "# מאגר הקהילה", ""]
-    TYPES = {"organization": "ארגון", "event": "כנס/אירוע", "group": "קהילה", "store": "חנות", "venue": "מתחם משחק", "activities": "סדנאות והפעלות", "kids": "חוגי ילדים"}
+    TYPES = {"organization": "ארגון", "event": "כנס/אירוע", "group": "קהילה", "store": "חנות", "venue": "מתחם משחק", "activities": "סדנאות והפעלות", "kids": "חוגי ילדים", "matnas": "מתנ״ס ומרכז קהילתי"}
     for it in data.get("communityData", []) + data.get("resourcesData", []):
         kind = ", ".join(TYPES.get(t, t) for t in types_of(it))
         where = f" | מיקום: {it['location']}" if it.get("location") else ""
