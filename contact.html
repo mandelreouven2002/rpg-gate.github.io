@@ -236,8 +236,8 @@ footer.footer nav{display:flex;flex-direction:column;align-items:flex-start;gap:
 footer.footer .foot-row{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:.4rem 1.4rem}
 </style>
 <style>
-.sheet+.sheet,.topics{margin-top:1.75rem}
-.topics{position:relative;max-width:860px;margin-inline:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+#content>*+*{margin-top:1.75rem}
+.topics{position:relative;z-index:1;width:100%;max-width:1240px;margin-inline:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
 .topics .sheet{margin:0;padding:1.5rem}
 .sheet.topic h2{margin:0 0 .5rem;color:var(--red-deep)}
 .topic ul{list-style:none;margin:0;padding:0}
@@ -247,6 +247,7 @@ footer.footer .foot-row{display:flex;flex-wrap:wrap;justify-content:flex-start;g
 .topic a small{color:var(--ink-2);font-size:.85rem}
 .topic a i{font-style:normal;color:var(--red);font-size:1.4rem}
 .topic a:hover b{text-decoration:underline}
+.sheet.direct p{margin:0}
 .direct{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
 .direct bdi{font-weight:700;overflow-wrap:anywhere}
 @media(max-width:700px){.topics{grid-template-columns:1fr}}
@@ -287,12 +288,12 @@ footer.footer .foot-row{display:flex;flex-wrap:wrap;justify-content:flex-start;g
   </div>
 </header>
 <main id="content">
-<div class="sheet">
+<div class="sheet wide">
   <h1>דברו איתנו</h1>
   <p class="lede">שער להרפתקה מתוחזק בהתנדבות. בחרו נושא ומלאו טופס קצר.</p>
 </div>
 <div class="topics"><section class="sheet topic"><h2>להוסיף</h2><ul><li><a href="contact-form?topic=event"><span><b>אירוע או כנס</b><small>כדי שיופיע בלוח האירועים</small></span><i aria-hidden="true">‹</i></a></li><li><a href="contact-form?topic=place"><span><b>מקום על המפה</b><small>קהילה, חוג, חנות או מתחם משחק</small></span><i aria-hidden="true">‹</i></a></li><li><a href="contact-form?topic=game"><span><b>משחק לקטלוג</b><small>משחק תפקידים בעברית</small></span><i aria-hidden="true">‹</i></a></li></ul></section><section class="sheet topic"><h2>לתקן</h2><ul><li><a href="contact-form?topic=fix"><span><b>עדכון מידע</b><small>משהו באתר לא מדויק</small></span><i aria-hidden="true">‹</i></a></li><li><a href="contact-form?topic=bug"><span><b>תקלה באתר</b><small>משהו לא עובד</small></span><i aria-hidden="true">‹</i></a></li><li><a href="contact-form?topic=remove"><span><b>הסרה או פרטיות</b><small>כולל זכויות יוצרים</small></span><i aria-hidden="true">‹</i></a></li></ul></section><section class="sheet topic"><h2>לקחת חלק</h2><ul><li><a href="contact-form?topic=content"><span><b>מאמרים ותוכן</b><small>רעיון או טיוטה</small></span><i aria-hidden="true">‹</i></a></li><li><a href="contact-form?topic=volunteer"><span><b>התנדבות ושיתוף פעולה</b><small>יש לכם מה להציע</small></span><i aria-hidden="true">‹</i></a></li></ul></section><section class="sheet topic"><h2>כל דבר אחר</h2><ul><li><a href="contact-form?topic=other"><span><b>שאלה או הצעה</b><small>נשמח לשמוע</small></span><i aria-hidden="true">‹</i></a></li></ul></section></div>
-<div class="sheet direct">
+<div class="sheet wide direct">
   <p>אפשר גם לכתוב ישירות: <bdi><a href="mailto:roleplay.top@outlook.co.il">roleplay.top@outlook.co.il</a></bdi></p>
   <a class="btn btn-ghost" href="updates">לערוץ העדכונים</a>
 </div>
