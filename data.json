@@ -85,16 +85,6 @@
       "location":"תל אביב"
     },
     {
-      "name":"לארפ ליברה",
-      "type":[
-        "event"
-      ],
-      "description":"אירוע לארפ ותיק עם דגש על סיפור מתמשך ועולם עשיר בו השחקנים מעצבים את העלילה.",
-      "link":"https://libra.co.il/",
-      "month":10,
-      "location":"תל אביב"
-    },
-    {
       "name":"כנס כרמיקון",
       "type":[
         "event"
@@ -109,7 +99,7 @@
       "type":[
         "event"
       ],
-      "description":"כנס משחקי תפקידים של חרבות וכשפים בתל אביב. הכנס מתקיים מספר פעם בשנה (בדרך כלל בחנוכה, פורים, פסח ובקיץ).",
+      "description":"כנס משחקי תפקידים של חרבות וכשפים בתל אביב. הכנס מתקיים מספר פעמים בשנה (בדרך כלל בחנוכה, פורים, פסח ובקיץ).",
       "link":"https://swordsandwizardry.co.il/adventurecon/",
       "month":12,
       "location":"תל אביב"
@@ -225,7 +215,7 @@
       "link":"https://thekingdom.co.il/"
     },
     {
-      "name":"סירולינה Sirolyna",
+      "name":"סירולינה Sirolynia",
       "type":[
         "store",
         "venue",
@@ -286,7 +276,7 @@
       "type":[
         "kids"
       ],
-      "location":"תל אביב (דיזינגוף סנטר)",
+      "location":"תל אביב (דיזנגוף סנטר)",
       "description":"תכנית החוגים של פריק תל אביב. מותאם לכל הגילאים, הלוחמים, והמכשפים!",
       "link":"https://www.freak-tlv.com/dnd-groups-adult"
     },
@@ -305,7 +295,7 @@
       "type":[
         "store"
       ],
-      "location":"תל אביב (דיזינגוף סנטר)",
+      "location":"תל אביב (דיזנגוף סנטר)",
       "description":"עסק משפחתי בו מייצרים אביזרים מעולם הפנטסיה והמד\"ב - בעבודת יד",
       "link":"https://www.facebook.com/mamootastudio/"
     },
@@ -344,7 +334,7 @@
         "kids",
         "activities"
       ],
-      "location":"ירשולים, גוש דן והשרון",
+      "location":"ירושלים, גוש דן והשרון",
       "description":"חוגי מבוכים ודרקונים, ימי הולדת, וקייטנות מגילאי היסודי ועד התיכון",
       "link":"https://pegasus-adventures.co.il/"
     },
@@ -446,13 +436,13 @@
       "link":"https://www.larp-g.com/spaceshiplarp"
     },
     {
-      "name":"האיפמריה לילדים",
+      "name":"האימפריה לילדים",
       "type":[
         "activities",
         "kids"
       ],
       "location":"גוש דן והמרכז",
-      "description":"משחקים, פעילויות, קייטנות, הרכות להורים ולילדים - דרך פנטסיה ומשחקי תפקידים",
+      "description":"משחקים, פעילויות, קייטנות, הדרכות להורים ולילדים - דרך פנטסיה ומשחקי תפקידים",
       "link":"https://headfun.co.il/"
     },
     {
@@ -461,7 +451,7 @@
         "kids"
       ],
       "location":"רחובות, תל אביב, גבעתיים",
-      "description":"פעילויות וימי שיא בעיקר במרכזי מחונניםם ומצטיינים באזור המרכז.",
+      "description":"פעילויות וימי שיא בעיקר במרכזי מחוננים ומצטיינים באזור המרכז.",
       "link":"https://www.auroragifted.com/"
     },
     {
