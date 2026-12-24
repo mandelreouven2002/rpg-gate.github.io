@@ -2281,7 +2281,7 @@ const ART = {
       const near = centres().filter(it => !region || regionsOf(it.location).includes(region));
       matnasFill(matnas, near);
       empty.hidden = res.length > 0 || near.length > 0;
-      empty.innerHTML = (region && !query) ? `עוד אין לנו מקומות מהסוג הזה באזור ${esc(rName)}. מכירים אחד? ספרו לנו ב-<a href="mailto:roleplay.top@outlook.co.il">roleplay.top@outlook.co.il</a>.` : emptyText;
+      empty.innerHTML = (region && !query) ? `עוד אין לנו מקומות מהסוג הזה באזור ${esc(rName)}. מכירים אחד? <a href="contact">צרו קשר</a> ונוסיף.` : emptyText;
       ul.innerHTML = res.slice(0, limit).map(entryHTML).join('');
       more.hidden = res.length <= limit;
       less.hidden = !(limit > ps() && limit >= res.length);
