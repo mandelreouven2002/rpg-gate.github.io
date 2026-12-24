@@ -49,6 +49,12 @@
       "method": "GET"
     },
     {
+      "name": "contact_page",
+      "description": "עמוד יצירת הקשר: הוספת אירוע, מקום או משחק, תיקון מידע ושאלות. השליחה מיועדת לאנשים ולא לסוכנים אוטומטיים.",
+      "url": "https://gate.roleplay.top/contact",
+      "method": "GET"
+    },
+    {
       "name": "read_full_site_text",
       "description": "כל תוכן האתר כטקסט אחד: המאמרים, מדריכי השיטות ומאגר הקהילה. מתאים לשאלות רחבות.",
       "url": "https://gate.roleplay.top/llms-full.txt",
