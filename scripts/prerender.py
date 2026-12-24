@@ -277,9 +277,51 @@ def render_articles(doc, data, today, date):
     return fill(doc, "systemCards", "".join(cards))
 
 
+def nextcon_parts(data, today):
+    """The events page (next-con.html). Mirrors the script in that page."""
+    m = today.month
+    ev = sorted(events_of(data), key=lambda e: (e["month"] - m) % 12)
+    if not ev:
+        return "<p>אין אירועים קרובים זמינים כרגע.</p>", ""
+    desc = lambda e: esc(e.get("description")) + (f' מיקום: {esc(e["location"])}.' if e.get("location") else "")
+    site = 'target="_blank" rel="noopener noreferrer"'
+    first = ev[0]
+    hero = (f'<div class="hero" aria-live="polite"><div class="leaf"><b>מתרחש בחודש</b><span id="ev-month">{MONTHS[first["month"] - 1]}</span><small>המועד עשוי להשתנות</small></div>'
+            f'<div><button type="button" class="ev-back" id="ev-back" hidden>חזרה לאירוע הקרוב</button><h2 class="ev-name" id="ev-name" tabindex="-1">{esc(first["name"])}</h2>'
+            f'<p id="ev-desc">{desc(first)}</p><div class="actions"><a class="btn btn-solid" id="ev-site" href="{esc(first["link"])}" {site}>לפרטים באתר הרשמי</a>'
+            f'<a class="btn btn-ghost" href="updates">תזכירו לי</a></div></div></div>')
+    out, quiet, year = [], [], today.year
+
+    def flush():
+        if quiet:
+            span = f"{quiet[0]} – {quiet[-1]}" if len(quiet) > 1 else quiet[0]
+            out.append(f'<div class="quiet">{span}: שקט ביומן</div>')
+            quiet.clear()
+
+    for k in range(12):
+        mo = (m - 1 + k) % 12 + 1
+        if k and mo == 1:
+            flush()
+            year += 1
+            out.append(f'<div class="jyear">{year}</div>')
+        items = [(i, e) for i, e in enumerate(ev) if e["month"] == mo]
+        if not items:
+            quiet.append(MONTHS[mo - 1])
+            continue
+        flush()
+        rows = "".join(
+            f'<article class="entry"><div><h3><button type="button" class="pick" data-i="{i}">{esc(e["name"])}</button></h3><p>{desc(e)}</p></div>'
+            f'<a class="btn btn-ghost" href="{esc(e["link"])}" {site}>לאתר</a></article>' for i, e in items)
+        now_cls, now_tag = ("", "") if k else (" now", "<small>עכשיו</small>")
+        out.append(f'<section class="month{now_cls}"><header><div>{MONTHS[mo - 1]}</div>{now_tag}</header><div class="entries">{rows}</div></section>')
+    flush()
+    return hero, "".join(out)
+
+
 def render_nextcon(doc, data, today, date):
-    doc = fill(doc, "con", con(data, today))
-    return fill(doc, "year", year(data, today))
+    hero, journal = nextcon_parts(data, today)
+    doc = fill(doc, "hero", hero)
+    return fill(doc, "journal", f'<div id="journal">{journal}</div>')
 
 
 def render_guides(doc, data, today, date):
