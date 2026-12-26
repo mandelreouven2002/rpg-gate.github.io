@@ -320,6 +320,8 @@ def build_item(root, it, items, data):
                               "availability": avail, "url": buy_url, "seller": seller}
         else:
             prod["offers"] = {"@type": "Offer", "price": p["min"], "priceCurrency": p.get("currency"), "availability": avail, "url": buy_url, "seller": seller}
+    if p and it.get("availability_unverified"):
+        prod["offers"].pop("availability", None)
     ld = {"@context": "https://schema.org", "@graph": [prod, {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "בית", "item": SITE},
         {"@type": "ListItem", "position": 2, "name": "קטלוג", "item": SITE + "catalog/"},
